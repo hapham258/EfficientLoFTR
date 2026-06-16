@@ -1,4 +1,4 @@
-name: eloftr
+name: eloftr_all
 channels:
   - pytorch
   - nvidia

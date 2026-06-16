@@ -1,3 +1,11 @@
+Setup:
+```
+conda env create -f environment.yaml
+conda activate eloftr_all
+pip install torch==2.0.0+cu118 --index-url https://download.pytorch.org/whl/cu118
+pip install -r requirements.txt 
+```
+
 # Efficient LoFTR: Semi-Dense Local Feature Matching with Sparse-Like Speed
 
 ### [Project Page](https://zju3dv.github.io/efficientloftr) | [Paper](https://zju3dv.github.io/efficientloftr/files/EfficientLoFTR.pdf) 
